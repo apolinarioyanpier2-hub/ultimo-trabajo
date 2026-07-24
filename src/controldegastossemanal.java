@@ -42,6 +42,6 @@ public class controldegastossemanal {
                     System.out.println("Opcion incorrecta");
             }
 
-        } while (opcion != 3);
+        } while (opcion != 3 );
     }
 }
